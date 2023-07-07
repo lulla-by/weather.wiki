@@ -27,26 +27,7 @@
 예시1 <br/>
 `[Feat] “추가 채팅기능 구현”`
 
-예시2 <br/>
-`[Docs] “Edit [[README.md](http://readme.md/)](http://README.md) 수정”`
 
 <br/>
 
-## Body(본문) 작성 규칙
-    
-코드를 **무엇을+왜** 변경했는지 설명
-
-1.  한 줄 당 최대 72자 이내로 작성
-2.  줄 수 제한없이 최대한 상세히 작성
-3.  **어떻게 변경 했는지** 보다 **무엇을 변경했는지**, **왜 변경했는지** 설명
-
-예시1 <br/>
-`채팅방 Entity 및 Dto 생성` <br/>
-`채팅 Controller 생성` <br/>
-`WebSocketConfiguration 작성`
-    
-예시2 <br/>
-`최신화된 API 기반으로 API 명세서 수정`
-
-<br/>
     
